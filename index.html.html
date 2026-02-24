@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reggae Angpao - One Love Giving</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#0df20d",
+                "reggae-red": "#e91e63",
+                "reggae-yellow": "#ffeb3b",
+                "background-light": "#f5f8f5",
+                "background-dark": "#0a110a",
+              },
+              fontFamily: {
+                "display": ["Spline Sans", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>.reggae-gradient {
+    background: linear-gradient(90deg, #e91e63 0%, #ffeb3b 50%, #0df20d 100%)
+    }
+.leaf-pattern {
+    opacity: 0.05;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBvZD6IGci81BLV8qCQ7rqAdo-GyXAaO7XSS6plUGtKsnD3_LExROZUNCnAoKJ7I-SfLNyV7NXa7--czwZwht2E1onkVNq7T4iRrUDB_1TpePyz4XNk35lD1tNcZpPi-3OFADpkkmU8BCWuQabUi1mWAd86BpgU_vteloOOPCvyqAzAKcbiJ8UvD-YjcrTsiJAf4zz-Pj76MCteM2cnhnoAuRS60s609aZlqwoumW2fg92b1eCyQJ73R1lhtkqEmn_8WJpMAx8KSIk)
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen relative overflow-x-hidden">
+<!-- Tropical Leaf Decorative Elements -->
+<div class="fixed top-0 left-0 w-full h-full pointer-events-none leaf-pattern"></div>
+<div class="fixed -top-20 -left-20 text-primary/10 select-none">
+<span class="material-symbols-outlined !text-[300px]">eco</span>
+</div>
+<div class="fixed -bottom-20 -right-20 text-reggae-red/10 select-none">
+<span class="material-symbols-outlined !text-[300px]">music_note</span>
+</div>
+<div class="relative flex flex-col items-center w-full max-w-[960px] mx-auto px-4 sm:px-10">
+<!-- Top Navigation -->
+<header class="w-full flex items-center justify-between py-6 border-b border-white/10">
+<div class="flex items-center gap-3">
+<div class="size-10 flex items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight uppercase">Reggae Angpao</h1>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-slate-800 text-white hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Profile Section -->
+<main class="w-full py-12 flex flex-col items-center">
+<div class="relative mb-8">
+<div class="absolute -inset-1 rounded-full reggae-gradient blur opacity-75"></div>
+<div class="relative size-40 rounded-full border-4 border-background-dark overflow-hidden">
+<img alt="Profile photo of a person with dreadlocks" class="w-full h-full object-cover" data-alt="Person with dreadlocks smiling in tropical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqrJT9ZnNTlSJf15jSbwuUiWglPUHlnQTdA08Fv5IK4P0LNk5jq7yTsItx6W47JvABjv9y5UJBEUkCy5EaKFZdGBR0H635hK2ZWknX1Ny0ZyV-kDsmV72XOZbeX0xlwKMFzg7aWDz7jIeABF_yrPiEbfkG89Rnyh8rBXpKH02wSMSXNLnckmqKR9d6otyovTi5QzO2RvfLNSszju3VpOLfF719Mc-GgGDjlELe6FbfuybEHXPRQiwkONboDn5Z_Fx_VB-5owK4YBw"/>
+</div>
+<div class="absolute bottom-1 right-1 bg-reggae-yellow text-background-dark p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined !text-xl font-bold">music_note</span>
+</div>
+</div>
+<div class="text-center space-y-2 mb-12">
+<h2 class="text-4xl font-bold tracking-tight">BILHAKQI MAHA</h2>
+<p class="text-primary font-medium tracking-widest uppercase">Spreading Good Vibes</p>
+<div class="flex items-center justify-center gap-2 mt-4">
+<span class="h-1 w-8 rounded-full bg-reggae-red"></span>
+<span class="h-1 w-8 rounded-full bg-reggae-yellow"></span>
+<span class="h-1 w-8 rounded-full bg-primary"></span>
+</div>
+</div>
+<!-- QR Code Section -->
+<div class="w-full max-w-sm bg-slate-900/50 backdrop-blur-md rounded-xl p-8 border border-white/5 flex flex-col items-center shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 reggae-gradient"></div>
+<h3 class="text-2xl font-bold mb-8 text-center">Scan to Give Love</h3>
+<div class="relative p-4 bg-white rounded-lg mb-8 group">
+<div class="absolute -inset-4 border-2 border-dashed border-primary/40 rounded-xl animate-pulse"></div>
+<img alt="QR Code for donation" class="size-48 relative z-10" data-alt="Modern QR code for digital payments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtWPJNUuccyBNzzrjSqX8lJVpRzd60S9mXtQPYcACm4yqH5FrqQIDj8Oqbcdq7D8XU-GDfLrouNgC0q0VEoAmkPtp2DDiEi_REFqQ2uk66DChSF5VLKWNt914dgFcmPvqVOFxNqJxeqF7mEx3fQHJD0UkXLITYQByTk1BlZzB_YBnG483uayrPBzs6ijzzHO3X9IqfLmHnVFWfU9stmIuj6iW73qYFNQSqId6bPpFsjrlUrnPAuu4rDwFv3WWfXk1wnUg8p_KZ4_w"/>
+</div>
+<p class="text-slate-400 text-center mb-8 px-4">
+                    Your contribution fuels the rhythm of the soul and helps us keep the fire burning.
+                </p>
+<div class="grid grid-cols-3 gap-3 w-full">
+<button class="py-3 px-4 rounded bg-primary/10 text-primary border border-primary/20 hover:bg-primary hover:text-background-dark transition-all font-bold">
+                        $5
+                    </button>
+<button class="py-3 px-4 rounded bg-reggae-yellow/10 text-reggae-yellow border border-reggae-yellow/20 hover:bg-reggae-yellow hover:text-background-dark transition-all font-bold">
+                        $10
+                    </button>
+<button class="py-3 px-4 rounded bg-reggae-red/10 text-reggae-red border border-reggae-red/20 hover:bg-reggae-red hover:text-white transition-all font-bold">
+                        $25
+                    </button>
+</div>
+</div>
+<!-- Custom Amount Button -->
+<button class="mt-8 flex items-center gap-2 px-8 py-4 rounded-full bg-primary text-background-dark font-bold text-lg hover:scale-105 active:scale-95 transition-transform shadow-[0_0_20px_rgba(13,242,13,0.3)]">
+<span class="material-symbols-outlined">favorite</span>
+                SEND CUSTOM BLESSING
+            </button>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-12 border-t border-white/10 flex flex-col items-center gap-6">
+<div class="flex items-center gap-6 text-slate-400">
+<span class="material-symbols-outlined hover:text-primary cursor-pointer">share</span>
+<span class="material-symbols-outlined hover:text-primary cursor-pointer">info</span>
+<span class="material-symbols-outlined hover:text-primary cursor-pointer">verified_user</span>
+</div>
+<div class="text-center">
+<p class="text-2xl font-bold reggae-gradient bg-clip-text text-transparent">One Love, One Heart</p>
+<p class="text-sm text-slate-500 mt-2 tracking-widest uppercase">Powered by Reggae Angpao © 2024</p>
+</div>
+<div class="flex gap-1">
+<div class="size-2 rounded-full bg-reggae-red"></div>
+<div class="size-2 rounded-full bg-reggae-yellow"></div>
+<div class="size-2 rounded-full bg-primary"></div>
+</div>
+</footer>
+</div>
+</body></html>
